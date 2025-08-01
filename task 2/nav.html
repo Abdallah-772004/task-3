@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task 2</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        nav{
+            height: 114px;
+            background-color: rgba(7, 7, 7, 0.812);
+
+        }
+        .title{
+            position: absolute;  
+            top: 31px;
+            left: 100px;
+
+        }
+        .links{
+            display: flex;
+            justify-content: space-evenly;
+            color: rgba(222, 222, 222, 1);
+        }
+        .nav-links{
+            width: 300px;
+            height: 29px;
+            position: absolute;
+            top: 42px;
+            left: 849px;
+        }
+        .icons{
+            display: flex;
+            gap: 20px;
+            position: absolute;
+            top: 60px;
+            left: 1261px;
+        }
+        .container{
+            height: 900px;
+            background-color:rgba(7, 7, 7, 1); 
+            background-image:url(./pngwing\ 1\ \(1\).svg);
+            background-repeat: no-repeat;
+            background-position: top;
+        }
+        .ananas{
+            color: rgba(255, 255, 255, 1);
+            padding-top: 100px;
+            padding-left: 50px;
+        }
+        .ananas h1{
+            font-size: 24px;
+            font-weight: 400;
+        }
+        .ananas p{
+            font-size: 16px;
+            font-weight: 100;
+        }
+        .fruit{
+            color: rgba(255, 255, 255, 1);
+            padding-left: 978px;
+        }
+        .fruit h1{
+            font-size: 64px;
+            font-weight: 700;
+        }
+        .fruit h1 span{
+            color: rgba(222, 199, 0, 1);
+            font-size: 16px;
+            font-weight: 400;
+        }
+        .fruit p{
+            font-size: 16px;
+            font-weight: 100;
+        }
+        .cards{
+            display: flex;
+        }
+        .orange{
+            height: 204px;
+            width: 500px;
+            color: rgba(255, 255, 255, 1);
+            background-color: rgba(23, 23, 25, 0.8);
+            padding-left: 30px;
+        }
+        .orange button{
+            background-color: rgba(222, 199, 0, 1);;
+            width: 96px;
+            height: 37px;
+            position: relative;
+            left: 300px;
+            top: -30px;
+        }
+        .melons{
+            background-color: rgba(23, 23, 25, 0.8);
+            color: rgba(255, 255, 255, 1);
+            width: 600px;
+            padding-left: 30px;
+        }
+        .melons button{
+            height: 37px;
+            width: 96px;
+            background-color: rgba(222, 199, 0, 1);
+            position: relative;
+            left: 400px;
+            top: -30px;
+        }
+        .favorite-fruits{
+            height: 100vh;
+            background-color: rgba(0, 0, 0, 1);
+        }
+        .start{
+            color: rgba(255, 255, 255, 1);
+            display: flex;
+            justify-content: space-between;
+        }
+        .more{
+            display: flex;
+            gap: 20px;
+            padding-right: 50px;
+        }
+        .porder{
+            width: 1159px;
+            height: 3px;
+            border: 1px solid rgba(23, 23, 25, 1);
+            margin-left: 150px;
+        }
+        .four-cards div{
+            width: 265px;
+            height: 414px;
+            background-color: rgba(24, 24, 26, 1);
+            color: rgba(255, 255, 255, 1);
+        }
+        .four-cards{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding-top: 20px;
+        }
+        .four-cards div button{
+            width: 96px;
+            height: 37px;
+            background-color: rgba(222, 199, 0, 1);
+        }
+        .fruit-shop{
+            height: 1000px;
+            background-color: rgba(0, 0, 0, 1);
+        }
+        .eight-cards{
+            display: grid;
+            grid-template-columns: repeat(4,auto);
+            grid-template-rows: repeat(2,auto);
+            justify-content: center;
+            column-gap: 20px;
+            row-gap: 20px;
+            padding-top: 20px;
+        }
+        .eight-cards div{
+            width: 265px;
+            height: 416px;
+            background-color: rgba(24, 24, 26, 1);
+            color: rgba(255, 255, 255, 1);
+        }
+        .eight-cards div button{
+            width: 96px;
+            height: 37px;
+            background-color: rgba(222, 199, 0, 1);
+        }
+
+
+
+      
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="title">
+            <img src="C:\Users\abdallah kamal\Downloads\Group 6 (1).svg" alt="food embire">
+        </div>
+        <div class="nav-links">
+            <ul type ="none" class="links">
+                <li>favorite fruits</li>
+                <li>fruit shop</li>
+                <li>about us</li>
+            </ul>
+        </div>
+        <div class="icons">
+            <img src="C:\Users\abdallah kamal\Downloads\carbon_login (1).svg" alt="login">
+             <img src="C:\Users\abdallah kamal\Downloads\Group (1).svg" alt="case">
+        </div>
+
+
+    </nav>
+    <section class="container">
+        <div class="ananas">
+            <h1>01/02</h1>
+            <h1>ananas</h1>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+        </div>
+        <div class="fruit">
+            <h1>fruit <span>Fruit Mania</span><br> delivery</h1>
+            <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. Exercitation veniam consequat sunt nostrud amet.</p>
+        </div>
+        <section class="cards">
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 3.svg" alt="">
+            </div>
+            <div class="orange">
+                <h1>Orange</h1>
+                <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <p>Amet minim mollit non deserunt ullamco </p>
+                <button>BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 4.svg" alt="">
+            </div>
+            <div class="melons">
+                <h1>Melons</h1>
+                <p>Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <p>Amet minim mollit non deserunt ullamco </p>
+                <button>BUY NOW</button>
+            </div>
+        </section>
+
+    </section>
+    <section class="favorite-fruits">
+        <div class="start">
+            <h1 style="font-size: 32px; font-weight: 900; padding-left: 50px;">Favorite Fruits</h1>
+            <div class="more">
+                 <h1 style="font-size: 16px; font-weight: 400;">More</h1>
+                 <img src="C:\Users\abdallah kamal\Downloads\Vector.svg" alt="" width="9" height="14" style="padding-top: 15px;">
+            </div>
+        </div>
+        <div class="porder"></div>
+        <div class="four-cards">
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 19.svg" alt="">
+                <h1 style="padding-left: 20px;">Banana</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                 <img src="C:\Users\abdallah kamal\Downloads\Rectangle 20.svg" alt="">
+                <h1 style="padding-left: 20px;">Orange</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 21.svg" alt="">
+                <h1 style="padding-left: 20px;">Pinaple</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                 <img src="C:\Users\abdallah kamal\Downloads\Rectangle 22.svg" alt="">
+                <h1 style="padding-left: 20px;">Apple</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+        </div>
+    </section>
+    <section class="fruit-shop">
+        <div class="start">
+            <h1 style="font-size: 32px; font-weight: 900; padding-left: 50px;">Fruit Shoop</h1>
+            <div class="more">
+                 <h1 style="font-size: 16px; font-weight: 400;">More</h1>
+                 <img src="C:\Users\abdallah kamal\Downloads\Vector.svg" alt="" width="9" height="14" style="padding-top: 15px;">
+            </div>
+        </div>
+        <div class="porder"></div>
+        <div class="eight-cards">
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 19 (1).svg" alt="">
+                <h1 style="padding-left: 20px;">Banana</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 20 (1).svg" alt="">
+                <h1 style="padding-left: 20px;">Orange</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 21 (1).svg" alt="">
+                <h1 style="padding-left: 20px;">Pinaple</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 22 (1).svg" alt="">
+                <h1 style="padding-left: 20px;">Apple</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 19 (2).svg" alt="">
+                <h1 style="padding-left: 20px;">Cherry</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 20 (2).svg" alt="">
+                <h1 style="padding-left: 20px;">Melon</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 21 (2).svg" alt="">
+                <h1 style="padding-left: 20px;">Strawberries</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+            <div>
+                <img src="C:\Users\abdallah kamal\Downloads\Rectangle 22 (2).svg" alt="">
+                <h1 style="padding-left: 20px;">Avocado</h1>
+                <p style="padding-left: 20px;">Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint.</p>
+                <button style="margin-left: 20px;">BUY NOW</button>
+            </div>
+        </div>
+
+
+    </section>
+
+
+</body>
+</html>
